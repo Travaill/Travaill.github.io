@@ -129,7 +129,7 @@
 
 My current recruitment is focused on domestic students. I do not currently plan to recruit international students.
 
-{% endif %}
+{% else %}
 
 <div lang="zh-CN" markdown="1">
 
@@ -165,3 +165,4 @@ My current recruitment is focused on domestic students. I do not currently plan 
 10. **是否支持继续深造？** 对于有继续读博或出国深造想法的同学，我会根据大家的研究方向、能力基础和个人规划，帮助推荐合适的导师和学校。海外方向包括新加坡 NTU、SUTD 等高校；国内方向包括西电、东南、港理工等高校。
 
 </div>
+{% endif %}

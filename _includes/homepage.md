@@ -70,9 +70,9 @@
 {% if page.lang == "en" %}## Invention Patents{% else %}## 发明专利{% endif %}
 
 {% if page.lang == "en" %}
-- **First inventor,** Gradient Correction-Based Method and System for Unlearning in Multimodal Medical Diagnosis Models. Chinese invention patent, application no. 202611252714.0. Granted November 27, 2026.
+- First inventor, Gradient Correction-Based Method and System for Unlearning in Multimodal Medical Diagnosis Models. Chinese invention patent, application no. 202611252714.0. Granted November 27, 2026.
 {% else %}
-- **第一发明人，**一种基于梯度校正的多模态医疗诊断模型遗忘方法及系统。中国发明专利，申请号：202611252714.0，授权日期：2026 年 11 月 27 日。
+- 第一发明人，一种基于梯度校正的多模态医疗诊断模型遗忘方法及系统。中国发明专利，申请号：202611252714.0，授权日期：2026 年 11 月 27 日。
 {% endif %}
 
 <!--

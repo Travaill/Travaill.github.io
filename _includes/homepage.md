@@ -24,9 +24,11 @@
 
 {% if page.lang == "en" %}
 - I am recruiting students for the 2027 intake in Cyberspace Security (academic master’s, 083900) and Artificial Intelligence (professional master’s, 085410). Interested domestic applicants are welcome to contact me by email. See **Prospective Students** for details.
+- 2026/11/27, our Chinese invention patent, “Gradient Correction-Based Method and System for Unlearning in Multimodal Medical Diagnosis Models,” was granted.
 - 2026/10/28, the paper "CMRG: Cross-modal Machine Unlearning via Rectified Gradients" was accepted by IEEE TDSC **(CCF A)**.
 {% else %}
 - 招收27级网络空间安全学硕（083900）和人工智能专硕（085410），欢迎感兴趣的同学发邮件咨询，详情请见**招生信息**
+- 2026/11/27，发明专利《一种基于梯度校正的多模态医疗诊断模型遗忘方法及系统》获授权。
 - 2026/10/28，论文"CMRG: Cross-modal Machine Unlearning via Rectified Gradients" 被IEEE TDSC录用 **(CCF A)**
 {% endif %}
 
@@ -64,6 +66,14 @@
 ### 2023
 
 - **(CVPR)** **Shen Lin**, Xiaoyu Zhang, Chenyang Chen, Xiaofeng Chen, and Willy Susilo. ERM-KTP: Knowledge-Level Machine Unlearning via Knowledge Transfer. **Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)**. 2023: 20147-20155. **(CCF-A)**
+
+{% if page.lang == "en" %}## Invention Patents{% else %}## 发明专利{% endif %}
+
+{% if page.lang == "en" %}
+- Gradient Correction-Based Method and System for Unlearning in Multimodal Medical Diagnosis Models. Chinese invention patent, application no. 202611252714.0. Granted November 27, 2026.
+{% else %}
+- 一种基于梯度校正的多模态医疗诊断模型遗忘方法及系统。中国发明专利，申请号：202611252714.0，授权日期：2026 年 11 月 27 日。
+{% endif %}
 
 <!--
 ## 发明专利

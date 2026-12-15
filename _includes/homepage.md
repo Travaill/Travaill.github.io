@@ -23,7 +23,6 @@
 {% if page.lang == "en" %}# 🔥 News{% else %}# 🔥 近期新闻{% endif %}
 
 {% if page.lang == "en" %}
-- I am recruiting students for the 2027 intake in Cyberspace Security (academic master’s, 083900) and Artificial Intelligence (professional master’s, 085410). Interested domestic applicants are welcome to contact me by email. See **Prospective Students** for details.
 - 2026/11/27, our Chinese invention patent, “Gradient Correction-Based Method and System for Unlearning in Multimodal Medical Diagnosis Models,” was granted.
 - 2026/10/28, the paper "CMRG: Cross-modal Machine Unlearning via Rectified Gradients" was accepted by IEEE TDSC **(CCF A)**.
 {% else %}
@@ -132,14 +131,9 @@
 {% if page.lang == "en" %}**Class of 2027**{% else %}**2027级**{% endif %}
 - 王天烁 
 
+{% if page.lang != 'en' %}
 <span class='anchor' id='prospective-students'></span>
-{% if page.lang == "en" %}# 📢 Prospective Students{% else %}# 📢 招生信息{% endif %} 
-
-{% if page.lang == "en" %}
-
-My current recruitment is focused on domestic students. I do not currently plan to recruit international students.
-
-{% else %}
+# 📢 招生信息
 
 <div lang="zh-CN" markdown="1">
 

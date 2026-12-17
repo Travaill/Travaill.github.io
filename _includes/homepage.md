@@ -111,6 +111,11 @@
 - **Area Chair:** [ACM Multimedia 2027](https://2027.acmmm.org/).
 - **Conference Reviewer:** ACM MM 2025–2026, CVPR 2025–2026, ICCV 2025, NeurIPS 2025–2026, BMVC 2026, AAAI 2027, ICLR 2027, WWW 2027.
 - **Journal Reviewer:** IEEE TDSC, IEEE TKDE.
+{% if page.lang == "en" %}
+- **Young Council Member:** Fujian Cyberspace Security Association.
+{% else %}
+- 福建省网络空间安全学会青年理事。
+{% endif %}
 
 
 <span class='anchor' id='students'></span>

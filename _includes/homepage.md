@@ -23,11 +23,13 @@
 {% if page.lang == "en" %}# 🔥 News{% else %}# 🔥 近期新闻{% endif %}
 
 {% if page.lang == "en" %}
+- 2026.12.24, our paper "CATA: Continual Machine Unlearning via Conflict-Averse Task Arithmetic" was accepted by [AAAI 2027 MultiRobust Workshop](https://robust-ai-2027.github.io/aaai27_workshop/).
 - 2026.12.17, I accepted an invitation to serve as an Area Chair for [ACM Multimedia 2027](https://2027.acmmm.org/).
 - 2026/11/27, our Chinese invention patent, “Gradient Correction-Based Method and System for Unlearning in Multimodal Medical Diagnosis Models,” was granted.
 - 2026/10/28, the paper "CMRG: Cross-modal Machine Unlearning via Rectified Gradients" was accepted by IEEE TDSC **(CCF A)**.
 {% else %}
 - 招收27级网络空间安全学硕（083900）和人工智能专硕（085410），欢迎感兴趣的同学发邮件咨询，详情请见**招生信息**
+- 2026.12.24，论文"CATA: Continual Machine Unlearning via Conflict-Averse Task Arithmetic" 被 [AAAI 2027 MultiRobust Workshop](https://robust-ai-2027.github.io/aaai27_workshop/) 录用。
 - 2026.12.17，受邀担任 [ACM Multimedia 2027](https://2027.acmmm.org/) 领域主席（Area Chair）。
 - 2026/11/27，发明专利《一种基于梯度校正的多模态医疗诊断模型遗忘方法及系统》获授权。
 - 2026/10/28，论文"CMRG: Cross-modal Machine Unlearning via Rectified Gradients" 被IEEE TDSC录用 **(CCF A)**
@@ -44,6 +46,10 @@
 - **(TNSE)** **Shen Lin**, Xiaoyu Zhang, Xu Ma, Xiaofeng Chen, Willy Susilo. DeepAW: A Customized DNN Watermarking Scheme Against Unreliable Participants. **IEEE Transactions on Network Science and Engineering (TNSE)**, 2025, 12(4): 2758 - 2769. **(Q1, IF=7.3)** <a class="show_paper_citations" data="ORwuKSYAAAAJ:8k81kl-MbHgC" href="https://scholar.google.com/scholar?oi=bibs&amp;hl=en&amp;cites=9933703466799372154">{% if page.lang == "en" %}Citations: {% else %}引用：{% endif %}3</a>
 
 {% if page.lang == "en" %}## All Papers{% else %}## 全部论文{% endif %}
+
+### 2027
+
+- **(AAAI Workshop)** **Shen Lin**, Jing Lin, Wenjie Li, and Kunpeng Xu. CATA: Continual Machine Unlearning via Conflict-Averse Task Arithmetic. **[AAAI 2027 Workshop on Multi-Objective and Multi-Task Optimization for Robust AI (MultiRobust)](https://robust-ai-2027.github.io/aaai27_workshop/)**. 2027. **({% if page.lang == "en" %}Accepted{% else %}已录用{% endif %})**
 
 ### 2026
 

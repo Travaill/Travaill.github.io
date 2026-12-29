@@ -113,7 +113,7 @@
 <span class='anchor' id='academic-services'></span>
 {% if page.lang == "en" %}# 💻 Academic Service{% else %}# 💻 学术服务{% endif %}
 
-- **Area Chair:** [ACM Multimedia 2027](https://2027.acmmm.org/).
+- **Area Chair:** [ACM Multimedia 2027](https://2027.acmmm.org/) (ACM MM).
 - **Conference Reviewer:** ACM MM 2025–2026, CVPR 2025–2026, ICCV 2025, NeurIPS 2025–2026, BMVC 2026, AAAI 2027, ICLR 2027, WWW 2027.
 - **Journal Reviewer:** IEEE TDSC, IEEE TKDE.
 {% if page.lang == "en" %}

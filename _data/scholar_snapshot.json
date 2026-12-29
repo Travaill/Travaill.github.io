@@ -7,7 +7,7 @@
     "counts"
   ],
   "scholar_id": "ORwuKSYAAAAJ",
-  "source": "https://scholar.google.com.hk/citations?user=ORwuKSYAAAAJ&hl=zh-CN",
+  "source": "https://scholar.google.com/citations?user=ORwuKSYAAAAJ&hl=en",
   "name": "Shen Lin",
   "url_picture": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=ORwuKSYAAAAJ&citpid=2",
   "affiliation": "Fujian Normal University",
@@ -18,7 +18,7 @@
   ],
   "email_domain": "@fjnu.edu.cn",
   "homepage": "http://travaill.github.io/",
-  "citedby": 202,
+  "citedby": 206,
   "publications": {
     "ORwuKSYAAAAJ:Y0pCki6q_DkC": {
       "container_type": "Publication",
@@ -29,7 +29,7 @@
       },
       "filled": false,
       "author_pub_id": "ORwuKSYAAAAJ:Y0pCki6q_DkC",
-      "num_citations": 89,
+      "num_citations": 91,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3652803470060293238",
       "cites_id": [
         "3652803470060293238"
@@ -44,7 +44,7 @@
       },
       "filled": false,
       "author_pub_id": "ORwuKSYAAAAJ:0EnyYjriUFMC",
-      "num_citations": 29,
+      "num_citations": 30,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4482309221604486400",
       "cites_id": [
         "4482309221604486400"
@@ -104,7 +104,7 @@
       },
       "filled": false,
       "author_pub_id": "ORwuKSYAAAAJ:KlAtU1dfN6UC",
-      "num_citations": 8,
+      "num_citations": 9,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11943169727913032249",
       "cites_id": [
         "11943169727913032249"
@@ -193,9 +193,20 @@
       "author_pub_id": "ORwuKSYAAAAJ:YOwf2qJgpHMC",
       "num_citations": null,
       "citedby_url": "https://scholar.google.com.hk/scholar?oi=bibs&hl=zh-CN&cites=9009304814923529953"
+    },
+    "ORwuKSYAAAAJ:Wp0gIr-vW9MC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "CMRG: Cross-Modal Machine Unlearning Via Rectified Gradients",
+        "pub_year": "2026"
+      },
+      "filled": false,
+      "author_pub_id": "ORwuKSYAAAAJ:Wp0gIr-vW9MC",
+      "num_citations": null
     }
   },
-  "citedby5y": 202,
+  "citedby5y": 206,
   "hindex": 6,
   "hindex5y": 6,
   "i10index": 5,
@@ -203,10 +214,10 @@
   "cites_per_year": {
     "2023": 12,
     "2024": 42,
-    "2025": 64,
-    "2026": 59
+    "2025": 63,
+    "2026": 86
   },
-  "updated": "2026-12-04T05:08:42Z",
-  "collection_method": "user_provided_google_scholar_screenshot",
-  "cites_per_year_updated": "2026-11-28T05:11:29Z"
+  "updated": "2026-12-29T13:59:29Z",
+  "collection_method": "google_scholar_profile_and_user_provided_screenshot",
+  "cites_per_year_updated": "2026-12-29T13:59:29Z"
 }

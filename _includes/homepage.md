@@ -54,7 +54,6 @@
 ### 2026
 
 - **(TDSC)** **Shen Lin**, Rongjie Chen, Junhao Dong, Xiaoyu Zhang, Limei Lin, Xiaofeng Chen, and Li Xu. [CMRG: Cross-modal Machine Unlearning via Rectified Gradients](https://doi.org/10.1109/TDSC.2026.3749467). **IEEE Transactions on Dependable and Secure Computing (TDSC)**. 2026. **({% if page.lang == "en" %}Early Access{% else %}在线发表（Early Access）{% endif %})** **(CCF-A)**
-- **(arXiv)** **({% if page.lang == "en" %}Preprint{% else %}预印本{% endif %})** **Shen Lin**, Junhao Dong, Rongjie Chen, Xiaoyu Zhang, Li Xu, Xiaofeng Chen. [CATA: Continual Machine Unlearning via Conflict-Averse Task Arithmetic](https://arxiv.org/abs/2605.18610)
 - **(arXiv)** **({% if page.lang == "en" %}Preprint{% else %}预印本{% endif %})** **Shen Lin**, Jing Lin, Junhao Dong, Piotr Koniusz, Li Xu. [ICED: Concept-level Machine Unlearning via Interpretable Concept Decomposition](https://arxiv.org/abs/2605.14309)
 - **(TCE)** Liang Chen, Chengwen Xue, Zhaobin Zhou, Limei Lin, Xiaoding Wang, **Shen Lin**, Jianxi Fan. [Secure Transmissions for 6G SDN-Based Healthcare Digital Twin Networks](https://ieeexplore.ieee.org/abstract/document/11477774/). **IEEE Transactions on Consumer Electronics**. 2026. **(Q1, IF=9.9)**
 - **(arXiv)** **({% if page.lang == "en" %}Preprint{% else %}预印本{% endif %})** Jinman Wu, Yi Xie, **Shen Lin**, Shiqian Zhao, Xiaofeng Chen. [Knowing without acting: The disentangled geometry of safety mechanisms in large language models](https://arxiv.org/abs/2603.05773)

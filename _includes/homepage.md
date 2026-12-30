@@ -114,7 +114,7 @@
 {% if page.lang == "en" %}# 💻 Academic Service{% else %}# 💻 学术服务{% endif %}
 
 - **Area Chair:** [ACM Multimedia 2027](https://2027.acmmm.org/) (ACM MM).
-- **Conference Reviewer:** ACM MM 2025–2026, CVPR 2025–2026, ICCV 2025, NeurIPS 2025–2026, BMVC 2026, AAAI 2027, ICLR 2027, WWW 2027.
+- **Conference Reviewer:** ACM MM 2025–2026, CVPR 2025–2027, ICCV 2025, NeurIPS 2025–2026, BMVC 2026, AAAI 2027 (Program Committee), ICLR 2027, WWW 2027, ACL ARR 2027 (January).
 - **Journal Reviewer:** IEEE TDSC, IEEE TKDE.
 {% if page.lang == "en" %}
 - **Young Council Member:** Fujian Cyberspace Security Association.
